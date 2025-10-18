@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<h2 align="center">
+    Добавить пользователя
+</h2>
+
+<form method="POST" action="/add_user">
+        <label for="name">Введите имя нового пользователя:</label><br>
+        <input type="text" id="name" name="name" placeholder="username"><br><br>
+        <label for="email">Введите email нового пользователя:</label><br>
+        <input type="email" id="email" name="email" placeholder="username@gmail.com"><br><br>
+        <input type="submit" value=" Добавить пользователя ">
+</form>
+
+{% endblock %}
